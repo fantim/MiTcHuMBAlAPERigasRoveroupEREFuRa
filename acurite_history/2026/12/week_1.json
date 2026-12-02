@@ -3162,5 +3162,17 @@
       "wind_dir_deg": 97,
       "rain_in": 1.7165354330708662
     }
+  },
+  {
+    "Acurite-Tower": {
+      "time": "2026-12-02 23:57:00",
+      "model": "Acurite-Tower",
+      "id": 4390,
+      "humidity": 68,
+      "temperature": 58.236551724138,
+      "wind_avg_mph": 0,
+      "wind_dir_deg": 0,
+      "rain_in": 0
+    }
   }
 ]
