@@ -8970,5 +8970,27 @@
       "wind_dir_deg": 105.46666666666667,
       "rain_in": 4.01968503937008
     }
+  },
+  {
+    "Acurite-Tower": {
+      "time": "2026-12-26 17:46:20",
+      "model": "Acurite-Tower",
+      "id": 4390,
+      "humidity": 87,
+      "temperature": 55.349374999999974,
+      "wind_avg_mph": 0,
+      "wind_dir_deg": 0,
+      "rain_in": 0
+    },
+    "Cotech-367959": {
+      "time": "2026-12-26 17:46:20",
+      "model": "Cotech-367959",
+      "id": 13,
+      "humidity": 87,
+      "temperature": 55.71515151515152,
+      "wind_avg_mph": 4.846703333333334,
+      "wind_dir_deg": 107.3030303030303,
+      "rain_in": 4.019685039370077
+    }
   }
 ]
