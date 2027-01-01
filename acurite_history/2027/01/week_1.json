@@ -538,5 +538,17 @@
       "wind_dir_deg": 0,
       "rain_in": 0
     }
+  },
+  {
+    "Acurite-Tower": {
+      "time": "2027-01-01 14:59:17",
+      "model": "Acurite-Tower",
+      "id": 4390,
+      "humidity": 96,
+      "temperature": 47.53999999999993,
+      "wind_avg_mph": 0,
+      "wind_dir_deg": 0,
+      "rain_in": 0
+    }
   }
 ]
